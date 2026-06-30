@@ -1,0 +1,6 @@
+{
+  "name": "VPN Client & Cybersecurity Dashboard",
+  "description": "An interactive VPN Connection Simulator and Cybersecurity Management center. Choose secure protocols, conduct latency and speed tests, view live traffic graphs, and consult an AI Cybersecurity Advisor powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
